@@ -46,7 +46,8 @@ DEST_ROOT="${DEST_ROOT:-content/docs}"
 # a version, add an entry (and bump params.docs_version in hugo.toml).
 VERSIONS=(
   "release/v1.1:v1.1.0"
-  "release/v1.2:v1.2.0"
+  "v1.2.0-incubating:v1.2.0"
+  "release/v1.2:v1.2.1"
   "release/v1.3:v1.3.0"
 )
 
