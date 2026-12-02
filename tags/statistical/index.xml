@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Statistical on Apache Texera</title><link>https://texera.staged.apache.org/tags/statistical/</link><description>Recent content in Statistical on Apache Texera</description><generator>Hugo</generator><language>en</language><atom:link href="https://texera.staged.apache.org/tags/statistical/index.xml" rel="self" type="application/rss+xml"/><item><title>Statistical</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/</guid><description>&lt;!--
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Statistical on Apache Texera</title><link>https://texera.apache.org/tags/statistical/</link><description>Recent content in Statistical on Apache Texera</description><generator>Hugo</generator><language>en</language><atom:link href="https://texera.apache.org/tags/statistical/index.xml" rel="self" type="application/rss+xml"/><item><title>Statistical</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -16,7 +16,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/"&gt;Visualization&lt;/a&gt; &amp;gt; Statistical&lt;/p&gt;</description></item><item><title>Statistical</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/"&gt;Visualization&lt;/a&gt; &amp;gt; Statistical&lt;/p&gt;</description></item><item><title>Statistical</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -34,7 +34,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/"&gt;Visualization&lt;/a&gt; &amp;gt; Statistical&lt;/p&gt;</description></item><item><title>Statistical</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/"&gt;Visualization&lt;/a&gt; &amp;gt; Statistical&lt;/p&gt;</description></item><item><title>Statistical</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -52,7 +52,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/"&gt;Visualization&lt;/a&gt; &amp;gt; Statistical&lt;/p&gt;</description></item><item><title>Box/Violin Plot</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/boxviolin-plot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/boxviolin-plot/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/"&gt;Visualization&lt;/a&gt; &amp;gt; Statistical&lt;/p&gt;</description></item><item><title>Box/Violin Plot</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/boxviolin-plot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/boxviolin-plot/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -70,7 +70,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Box/Violin Plot</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/boxviolin-plot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/boxviolin-plot/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Box/Violin Plot</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/boxviolin-plot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/boxviolin-plot/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -88,7 +88,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Box/Violin Plot</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/boxviolin-plot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/boxviolin-plot/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Box/Violin Plot</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/boxviolin-plot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/boxviolin-plot/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -106,7 +106,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Continuous Error Bands</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/continuous-error-bands/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/continuous-error-bands/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Continuous Error Bands</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/continuous-error-bands/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/continuous-error-bands/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -124,7 +124,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Continuous Error Bands</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/continuous-error-bands/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/continuous-error-bands/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Continuous Error Bands</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/continuous-error-bands/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/continuous-error-bands/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -142,7 +142,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Continuous Error Bands</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/continuous-error-bands/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/continuous-error-bands/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Continuous Error Bands</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/continuous-error-bands/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/continuous-error-bands/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -160,7 +160,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Empirical Cumulative Distribution Plot</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/empirical-cumulative-distribution-plot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/empirical-cumulative-distribution-plot/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Empirical Cumulative Distribution Plot</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/empirical-cumulative-distribution-plot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/empirical-cumulative-distribution-plot/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -178,7 +178,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Empirical Cumulative Distribution Plot</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/empirical-cumulative-distribution-plot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/empirical-cumulative-distribution-plot/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Empirical Cumulative Distribution Plot</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/empirical-cumulative-distribution-plot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/empirical-cumulative-distribution-plot/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -196,7 +196,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Empirical Cumulative Distribution Plot</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/empirical-cumulative-distribution-plot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/empirical-cumulative-distribution-plot/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Empirical Cumulative Distribution Plot</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/empirical-cumulative-distribution-plot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/empirical-cumulative-distribution-plot/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -214,7 +214,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Histogram</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/histogram/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/histogram/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Histogram</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/histogram/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/histogram/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -232,7 +232,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Histogram</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/histogram/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/histogram/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Histogram</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/histogram/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/histogram/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -250,7 +250,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Histogram</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/histogram/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/histogram/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Histogram</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/histogram/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/histogram/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -268,7 +268,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Histogram2D</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/histogram2d/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/histogram2d/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Histogram2D</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/histogram2d/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/histogram2d/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -286,7 +286,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Histogram2D</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/histogram2d/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/histogram2d/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Histogram2D</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/histogram2d/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/histogram2d/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -304,7 +304,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Histogram2D</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/histogram2d/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/histogram2d/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Histogram2D</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/histogram2d/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/histogram2d/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -322,7 +322,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Scatter Matrix Chart</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/scatter-matrix-chart/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/scatter-matrix-chart/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Scatter Matrix Chart</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/scatter-matrix-chart/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/scatter-matrix-chart/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -340,7 +340,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Scatter Matrix Chart</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/scatter-matrix-chart/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/scatter-matrix-chart/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Scatter Matrix Chart</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/scatter-matrix-chart/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/scatter-matrix-chart/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -358,7 +358,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Scatter Matrix Chart</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/scatter-matrix-chart/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/scatter-matrix-chart/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Scatter Matrix Chart</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/scatter-matrix-chart/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/scatter-matrix-chart/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -376,7 +376,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Strip Chart</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/strip-chart/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/strip-chart/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Strip Chart</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/strip-chart/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/strip-chart/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -394,7 +394,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Strip Chart</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/strip-chart/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/strip-chart/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Strip Chart</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/strip-chart/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/strip-chart/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -412,7 +412,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Strip Chart</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/strip-chart/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/strip-chart/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Strip Chart</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/strip-chart/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/strip-chart/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -430,7 +430,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Tree Plot</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/tree-plot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/tree-plot/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Tree Plot</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/tree-plot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/statistical/tree-plot/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -448,7 +448,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Tree Plot</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/tree-plot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/tree-plot/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Tree Plot</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/tree-plot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/statistical/tree-plot/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -466,7 +466,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Tree Plot</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/tree-plot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/tree-plot/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Tree Plot</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/tree-plot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/statistical/tree-plot/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -484,4 +484,4 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Visualization&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/visualization/"&gt;Statistical&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>

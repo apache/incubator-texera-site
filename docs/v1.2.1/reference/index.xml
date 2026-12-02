@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Reference on Apache Texera</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/</link><description>Recent content in Reference on Apache Texera</description><generator>Hugo</generator><language>en</language><atom:link href="https://texera.staged.apache.org/docs/v1.2.1/reference/index.xml" rel="self" type="application/rss+xml"/><item><title>Engine</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/engine/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/engine/</guid><description>&lt;!--
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Reference on Apache Texera</title><link>https://texera.apache.org/docs/v1.2.1/reference/</link><description>Recent content in Reference on Apache Texera</description><generator>Hugo</generator><language>en</language><atom:link href="https://texera.apache.org/docs/v1.2.1/reference/index.xml" rel="self" type="application/rss+xml"/><item><title>Engine</title><link>https://texera.apache.org/docs/v1.2.1/reference/engine/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/engine/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -15,7 +15,7 @@
  ~ KIND, either express or implied. See the License for the
  ~ specific language governing permissions and limitations
  ~ under the License.
---&gt;</description></item><item><title>Frontend</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/frontend/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/frontend/</guid><description>&lt;!--
+--&gt;</description></item><item><title>Frontend</title><link>https://texera.apache.org/docs/v1.2.1/reference/frontend/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/frontend/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -32,7 +32,7 @@
  ~ KIND, either express or implied. See the License for the
  ~ specific language governing permissions and limitations
  ~ under the License.
---&gt;</description></item><item><title>Project Structure</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/project-structure/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/project-structure/</guid><description>&lt;!--
+--&gt;</description></item><item><title>Project Structure</title><link>https://texera.apache.org/docs/v1.2.1/reference/project-structure/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/project-structure/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -49,7 +49,7 @@
  ~ KIND, either express or implied. See the License for the
  ~ specific language governing permissions and limitations
  ~ under the License.
---&gt;</description></item><item><title>Storage</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/storage/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/storage/</guid><description>&lt;!--
+--&gt;</description></item><item><title>Storage</title><link>https://texera.apache.org/docs/v1.2.1/reference/storage/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/storage/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -66,7 +66,7 @@
  ~ KIND, either express or implied. See the License for the
  ~ specific language governing permissions and limitations
  ~ under the License.
---&gt;</description></item><item><title>Configuration</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/configuration/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/configuration/</guid><description>&lt;!--
+--&gt;</description></item><item><title>Configuration</title><link>https://texera.apache.org/docs/v1.2.1/reference/configuration/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/configuration/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information

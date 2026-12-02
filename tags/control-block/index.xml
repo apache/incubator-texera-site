@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Control-Block on Apache Texera</title><link>https://texera.staged.apache.org/tags/control-block/</link><description>Recent content in Control-Block on Apache Texera</description><generator>Hugo</generator><language>en</language><atom:link href="https://texera.staged.apache.org/tags/control-block/index.xml" rel="self" type="application/rss+xml"/><item><title>Control Block</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/control-block/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/control-block/</guid><description>&lt;!--
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Control-Block on Apache Texera</title><link>https://texera.apache.org/tags/control-block/</link><description>Recent content in Control-Block on Apache Texera</description><generator>Hugo</generator><language>en</language><atom:link href="https://texera.apache.org/tags/control-block/index.xml" rel="self" type="application/rss+xml"/><item><title>Control Block</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/control-block/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/control-block/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -16,7 +16,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; Control Block&lt;/p&gt;</description></item><item><title>Control Block</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/control-block/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/control-block/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; Control Block&lt;/p&gt;</description></item><item><title>Control Block</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/control-block/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/control-block/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -34,7 +34,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; Control Block&lt;/p&gt;</description></item><item><title>Control Block</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/control-block/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/control-block/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; Control Block&lt;/p&gt;</description></item><item><title>Control Block</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/control-block/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/control-block/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -52,7 +52,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; Control Block&lt;/p&gt;</description></item><item><title>If</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/control-block/if/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/control-block/if/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; Control Block&lt;/p&gt;</description></item><item><title>If</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/control-block/if/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/control-block/if/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -70,7 +70,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Control Block&lt;/a&gt;&lt;/p&gt;</description></item><item><title>If</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/control-block/if/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/control-block/if/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Control Block&lt;/a&gt;&lt;/p&gt;</description></item><item><title>If</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/control-block/if/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/control-block/if/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -88,7 +88,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Control Block&lt;/a&gt;&lt;/p&gt;</description></item><item><title>If</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/control-block/if/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/control-block/if/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Control Block&lt;/a&gt;&lt;/p&gt;</description></item><item><title>If</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/control-block/if/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/control-block/if/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -106,7 +106,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Control Block&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Sleep</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/control-block/sleep/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/control-block/sleep/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Control Block&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Sleep</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/control-block/sleep/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/control-block/sleep/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -124,7 +124,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Control Block&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Sleep</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/control-block/sleep/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/control-block/sleep/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Control Block&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Sleep</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/control-block/sleep/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/control-block/sleep/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -142,7 +142,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Control Block&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Sleep</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/control-block/sleep/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/control-block/sleep/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Control Block&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Sleep</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/control-block/sleep/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/control-block/sleep/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -160,4 +160,4 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Control Block&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Control Block&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>

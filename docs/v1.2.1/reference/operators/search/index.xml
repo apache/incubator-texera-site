@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Search on Apache Texera</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/search/</link><description>Recent content in Search on Apache Texera</description><generator>Hugo</generator><language>en</language><atom:link href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/search/index.xml" rel="self" type="application/rss+xml"/><item><title>Dictionary matcher</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/search/dictionary-matcher/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/search/dictionary-matcher/</guid><description>&lt;!--
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Search on Apache Texera</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/search/</link><description>Recent content in Search on Apache Texera</description><generator>Hugo</generator><language>en</language><atom:link href="https://texera.apache.org/docs/v1.2.1/reference/operators/search/index.xml" rel="self" type="application/rss+xml"/><item><title>Dictionary matcher</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/search/dictionary-matcher/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/search/dictionary-matcher/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -16,7 +16,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Search&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Keyword Search</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/search/keyword-search/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/search/keyword-search/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Search&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Keyword Search</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/search/keyword-search/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/search/keyword-search/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -34,7 +34,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Search&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Regular Expression</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/search/regular-expression/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/search/regular-expression/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Search&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Regular Expression</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/search/regular-expression/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/search/regular-expression/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -52,7 +52,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Search&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Substring Search</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/search/substring-search/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/search/substring-search/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Search&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Substring Search</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/search/substring-search/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/search/substring-search/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -70,4 +70,4 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Search&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Search&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>

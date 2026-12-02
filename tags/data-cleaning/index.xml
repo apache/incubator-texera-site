@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Data-Cleaning on Apache Texera</title><link>https://texera.staged.apache.org/tags/data-cleaning/</link><description>Recent content in Data-Cleaning on Apache Texera</description><generator>Hugo</generator><language>en</language><atom:link href="https://texera.staged.apache.org/tags/data-cleaning/index.xml" rel="self" type="application/rss+xml"/><item><title>Join</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/join/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/join/</guid><description>&lt;!--
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Data-Cleaning on Apache Texera</title><link>https://texera.apache.org/tags/data-cleaning/</link><description>Recent content in Data-Cleaning on Apache Texera</description><generator>Hugo</generator><language>en</language><atom:link href="https://texera.apache.org/tags/data-cleaning/index.xml" rel="self" type="application/rss+xml"/><item><title>Join</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/join/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/join/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -16,7 +16,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Join&lt;/p&gt;</description></item><item><title>Join</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/join/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/join/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Join&lt;/p&gt;</description></item><item><title>Join</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/join/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/join/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -34,7 +34,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Join&lt;/p&gt;</description></item><item><title>Join</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/join/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/join/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Join&lt;/p&gt;</description></item><item><title>Join</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/join/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/join/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -52,7 +52,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Join&lt;/p&gt;</description></item><item><title>Set</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Join&lt;/p&gt;</description></item><item><title>Set</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -70,7 +70,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Set&lt;/p&gt;</description></item><item><title>Set</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Set&lt;/p&gt;</description></item><item><title>Set</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -88,7 +88,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Set&lt;/p&gt;</description></item><item><title>Set</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Set&lt;/p&gt;</description></item><item><title>Set</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -106,7 +106,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Set&lt;/p&gt;</description></item><item><title>Aggregate</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/aggregate/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/aggregate/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Set&lt;/p&gt;</description></item><item><title>Aggregate</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/aggregate/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/aggregate/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -124,7 +124,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Aggregate&lt;/p&gt;</description></item><item><title>Aggregate</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/aggregate/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/aggregate/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Aggregate&lt;/p&gt;</description></item><item><title>Aggregate</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/aggregate/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/aggregate/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -142,7 +142,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Aggregate&lt;/p&gt;</description></item><item><title>Aggregate</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/aggregate/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/aggregate/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Aggregate&lt;/p&gt;</description></item><item><title>Aggregate</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/aggregate/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/aggregate/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -160,7 +160,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Aggregate&lt;/p&gt;</description></item><item><title>Data Cleaning</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Aggregate&lt;/p&gt;</description></item><item><title>Data Cleaning</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -178,7 +178,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; Data Cleaning&lt;/p&gt;</description></item><item><title>Data Cleaning</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; Data Cleaning&lt;/p&gt;</description></item><item><title>Data Cleaning</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -196,7 +196,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; Data Cleaning&lt;/p&gt;</description></item><item><title>Data Cleaning</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; Data Cleaning&lt;/p&gt;</description></item><item><title>Data Cleaning</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -214,7 +214,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; Data Cleaning&lt;/p&gt;</description></item><item><title>Sort</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/sort/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/sort/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; Data Cleaning&lt;/p&gt;</description></item><item><title>Sort</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/sort/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/sort/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -232,7 +232,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Sort&lt;/p&gt;</description></item><item><title>Sort</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/sort/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/sort/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Sort&lt;/p&gt;</description></item><item><title>Sort</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/sort/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/sort/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -250,7 +250,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Sort&lt;/p&gt;</description></item><item><title>Sort</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/sort/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/sort/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Sort&lt;/p&gt;</description></item><item><title>Sort</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/sort/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/sort/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -268,7 +268,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Sort&lt;/p&gt;</description></item><item><title>Aggregate</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/aggregate/aggregate/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/aggregate/aggregate/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; Sort&lt;/p&gt;</description></item><item><title>Aggregate</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/aggregate/aggregate/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/aggregate/aggregate/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -286,7 +286,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Aggregate&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Aggregate</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/aggregate/aggregate/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/aggregate/aggregate/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Aggregate&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Aggregate</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/aggregate/aggregate/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/aggregate/aggregate/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -304,7 +304,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Aggregate&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Aggregate</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/aggregate/aggregate/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/aggregate/aggregate/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Aggregate&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Aggregate</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/aggregate/aggregate/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/aggregate/aggregate/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -322,7 +322,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Aggregate&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Cartesian Product</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/join/cartesian-product/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/join/cartesian-product/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Aggregate&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Cartesian Product</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/join/cartesian-product/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/join/cartesian-product/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -340,7 +340,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Join&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Cartesian Product</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/join/cartesian-product/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/join/cartesian-product/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Join&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Cartesian Product</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/join/cartesian-product/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/join/cartesian-product/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -358,7 +358,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Join&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Cartesian Product</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/join/cartesian-product/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/join/cartesian-product/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Join&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Cartesian Product</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/join/cartesian-product/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/join/cartesian-product/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -376,7 +376,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Join&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Difference</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/difference/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/difference/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Join&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Difference</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/difference/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/difference/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -394,7 +394,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Difference</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/difference/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/difference/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Difference</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/difference/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/difference/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -412,7 +412,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Difference</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/difference/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/difference/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Difference</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/difference/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/difference/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -430,7 +430,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Distinct</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/distinct/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/distinct/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Distinct</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/distinct/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/distinct/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -448,7 +448,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Distinct</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/distinct/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/distinct/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Distinct</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/distinct/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/distinct/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -466,7 +466,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Distinct</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/distinct/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/distinct/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Distinct</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/distinct/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/distinct/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -484,7 +484,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Filter</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/filter/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/filter/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Filter</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/filter/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/filter/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -502,7 +502,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Filter</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/filter/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/filter/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Filter</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/filter/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/filter/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -520,7 +520,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Filter</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/filter/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/filter/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Filter</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/filter/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/filter/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -538,7 +538,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Hash Join</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/join/hash-join/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/join/hash-join/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Hash Join</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/join/hash-join/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/join/hash-join/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -556,7 +556,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Join&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Hash Join</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/join/hash-join/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/join/hash-join/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Join&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Hash Join</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/join/hash-join/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/join/hash-join/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -574,7 +574,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Join&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Hash Join</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/join/hash-join/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/join/hash-join/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Join&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Hash Join</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/join/hash-join/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/join/hash-join/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -592,7 +592,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Join&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Intersect</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/intersect/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/intersect/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Join&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Intersect</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/intersect/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/intersect/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -610,7 +610,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Intersect</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/intersect/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/intersect/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Intersect</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/intersect/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/intersect/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -628,7 +628,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Intersect</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/intersect/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/intersect/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Intersect</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/intersect/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/intersect/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -646,7 +646,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Interval Join</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/join/interval-join/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/join/interval-join/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Interval Join</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/join/interval-join/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/join/interval-join/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -664,7 +664,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Join&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Interval Join</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/join/interval-join/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/join/interval-join/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Join&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Interval Join</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/join/interval-join/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/join/interval-join/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -682,7 +682,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Join&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Interval Join</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/join/interval-join/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/join/interval-join/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Join&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Interval Join</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/join/interval-join/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/join/interval-join/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -700,7 +700,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Join&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Limit</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/limit/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/limit/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Join&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Limit</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/limit/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/limit/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -718,7 +718,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Limit</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/limit/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/limit/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Limit</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/limit/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/limit/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -736,7 +736,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Limit</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/limit/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/limit/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Limit</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/limit/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/limit/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -754,7 +754,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Projection</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/projection/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/projection/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Projection</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/projection/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/projection/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -772,7 +772,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Projection</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/projection/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/projection/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Projection</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/projection/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/projection/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -790,7 +790,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Projection</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/projection/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/projection/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Projection</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/projection/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/projection/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -808,7 +808,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Sort</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/sort/sort/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/sort/sort/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Sort</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/sort/sort/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/sort/sort/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -826,7 +826,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Sort&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Sort</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/sort/sort/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/sort/sort/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Sort&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Sort</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/sort/sort/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/sort/sort/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -844,7 +844,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Sort&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Sort</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/sort/sort/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/sort/sort/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Sort&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Sort</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/sort/sort/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/sort/sort/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -862,7 +862,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Sort&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Sort Partitions</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/sort/sort-partitions/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/sort/sort-partitions/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Sort&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Sort Partitions</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/sort/sort-partitions/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/sort/sort-partitions/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -880,7 +880,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Sort&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Sort Partitions</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/sort/sort-partitions/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/sort/sort-partitions/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Sort&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Sort Partitions</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/sort/sort-partitions/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/sort/sort-partitions/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -898,7 +898,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Sort&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Sort Partitions</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/sort/sort-partitions/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/sort/sort-partitions/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Sort&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Sort Partitions</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/sort/sort-partitions/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/sort/sort-partitions/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -916,7 +916,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Sort&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Stable Merge Sort</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/sort/stable-merge-sort/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/sort/stable-merge-sort/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Sort&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Stable Merge Sort</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/sort/stable-merge-sort/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/sort/stable-merge-sort/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -934,7 +934,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Sort&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Stable Merge Sort</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/sort/stable-merge-sort/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/sort/stable-merge-sort/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Sort&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Stable Merge Sort</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/sort/stable-merge-sort/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/sort/stable-merge-sort/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -952,7 +952,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Sort&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Stable Merge Sort</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/sort/stable-merge-sort/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/sort/stable-merge-sort/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Sort&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Stable Merge Sort</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/sort/stable-merge-sort/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/sort/stable-merge-sort/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -970,7 +970,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Sort&lt;/a&gt;&lt;/p&gt;</description></item><item><title>SymmetricDifference</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/symmetricdifference/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/symmetricdifference/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Sort&lt;/a&gt;&lt;/p&gt;</description></item><item><title>SymmetricDifference</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/symmetricdifference/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/symmetricdifference/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -988,7 +988,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>SymmetricDifference</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/symmetricdifference/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/symmetricdifference/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>SymmetricDifference</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/symmetricdifference/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/symmetricdifference/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -1006,7 +1006,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>SymmetricDifference</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/symmetricdifference/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/symmetricdifference/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>SymmetricDifference</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/symmetricdifference/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/symmetricdifference/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -1024,7 +1024,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Type Casting</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/type-casting/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/type-casting/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Type Casting</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/type-casting/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/type-casting/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -1042,7 +1042,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Type Casting</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/type-casting/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/type-casting/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Type Casting</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/type-casting/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/type-casting/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -1060,7 +1060,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Type Casting</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/type-casting/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/type-casting/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Type Casting</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/type-casting/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/type-casting/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -1078,7 +1078,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Union</title><link>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/union/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/union/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Union</title><link>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/union/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/set/union/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -1096,7 +1096,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Union</title><link>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/union/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/union/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.0/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Union</title><link>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/union/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/set/union/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -1114,7 +1114,7 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Union</title><link>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/union/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/union/</guid><description>&lt;!--
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.2.1/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.2.1/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Union</title><link>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/union/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/set/union/</guid><description>&lt;!--
  ~ Licensed to the Apache Software Foundation (ASF) under one
  ~ or more contributor license agreements. See the NOTICE file
  ~ distributed with this work for additional information
@@ -1132,4 +1132,4 @@
  ~ specific language governing permissions and limitations
  ~ under the License.
 --&gt;
-&lt;p&gt;&lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.staged.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;&lt;a href="https://texera.apache.org/docs/v1.3.0/reference/"&gt;Home&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/"&gt;Data Cleaning&lt;/a&gt; &amp;gt; &lt;a href="https://texera.apache.org/docs/v1.3.0/reference/operators/data-cleaning/"&gt;Set&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>
