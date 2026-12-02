@@ -41,7 +41,14 @@ jobs:
 
       - name: Build Hugo site
         run: |
-          hugo --minify -d public
+          # main publishes to texera.apache.org, staging to texera.staged.apache.org
+          src_branch="${GITHUB_REF#refs/heads/}"
+          if [ "$src_branch" = "main" ]; then
+            base_url="https://texera.apache.org/"
+          else
+            base_url="https://texera.staged.apache.org/"
+          fi
+          hugo --minify -d public --baseURL "$base_url"
 
       - name: Determine publish branch and copy `.asf.yaml` into `public`
         id: vars
