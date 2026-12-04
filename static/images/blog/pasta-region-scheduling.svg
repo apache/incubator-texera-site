@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 356" role="img">
+  <rect width="1080" height="356" fill="#ffffff"/>
+  <circle cx="218" cy="18" r="4.3" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <text x="228" y="22" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a1a1a">non-blocking port</text>
+  <circle cx="352" cy="18" r="4.3" fill="#cc0000" stroke="#660000" stroke-width="1.2"/>
+  <text x="362" y="22" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a1a1a">blocking port</text>
+  <line x1="462.0" y1="18.0" x2="493.5" y2="18.0" stroke="#1f70c1" stroke-width="1.9"/><polygon points="502.0,18.0 493.5,22.5 493.5,13.5" fill="#1f70c1"/>
+  <text x="510" y="22" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f70c1">pipelined edge</text>
+  <line x1="616.0" y1="18.0" x2="642.4" y2="18.0" stroke="#c8961e" stroke-width="1.9"/><polygon points="650.2,18.0 642.4,22.4 642.4,13.6" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/><polygon points="658.0,18.0 650.2,22.4 650.2,13.6" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="666" y="22" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#c8961e">materialized edge</text>
+  <rect x="790" y="10" width="22" height="15" rx="3" fill="none" stroke="#7f7f7f" stroke-width="1.4" stroke-dasharray="3,3"/>
+  <text x="818" y="22" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a1a1a">region</text>
+  <text x="166" y="42" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#1a1a1a">v<tspan dy="3" font-style="normal" font-size="9.5">1</tspan><tspan dy="-3" font-family="Arial, Helvetica, sans-serif" font-style="normal" font-size="12" fill="#595959">: Read Logs</tspan></text>
+  <text x="318" y="42" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#1a1a1a">v<tspan dy="3" font-style="normal" font-size="9.5">2</tspan><tspan dy="-3" font-family="Arial, Helvetica, sans-serif" font-style="normal" font-size="12" fill="#595959">: Aggregate Baselines</tspan></text>
+  <text x="506" y="42" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#1a1a1a">v<tspan dy="3" font-style="normal" font-size="9.5">3</tspan><tspan dy="-3" font-family="Arial, Helvetica, sans-serif" font-style="normal" font-size="12" fill="#595959">: Unpack &amp; Embed</tspan></text>
+  <text x="676" y="42" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#1a1a1a">v<tspan dy="3" font-style="normal" font-size="9.5">4</tspan><tspan dy="-3" font-family="Arial, Helvetica, sans-serif" font-style="normal" font-size="12" fill="#595959">: LLM Judge</tspan></text>
+  <text x="822" y="42" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#1a1a1a">v<tspan dy="3" font-style="normal" font-size="9.5">5</tspan><tspan dy="-3" font-family="Arial, Helvetica, sans-serif" font-style="normal" font-size="12" fill="#595959">: Inspect Failures</tspan></text>
+  <text x="180" y="74" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#1a1a1a">(a) Blocking cut only</text>
+  <text x="180" y="92" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="12.5" font-weight="700" fill="#b85450">unschedulable</text>
+  <rect x="28" y="106" width="316" height="152" rx="10" fill="none" stroke="#7f7f7f" stroke-width="1.5" stroke-dasharray="3,4"/>
+  <text x="42" y="124" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#7f7f7f">R<tspan dy="3" font-style="normal" font-size="10">1</tspan></text>
+  <circle cx="56.0" cy="182.0" r="18.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="56.0" y="187.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">1</tspan></text>
+  <circle cx="76.5" cy="172.9" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="76.5" cy="191.1" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="152.0" cy="134.0" r="18.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="152.0" y="139.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">2</tspan></text>
+  <circle cx="129.6" cy="134.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="174.4" cy="134.0" r="4.2" fill="#cc0000" stroke="#660000" stroke-width="1.2"/>
+  <circle cx="152.0" cy="230.0" r="18.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="152.0" y="235.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">3</tspan></text>
+  <circle cx="129.6" cy="230.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="174.4" cy="230.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="244.0" cy="182.0" r="18.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="244.0" y="187.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">4</tspan></text>
+  <circle cx="223.8" cy="172.3" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="223.8" cy="191.7" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="266.4" cy="182.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="318.0" cy="182.0" r="18.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="318.0" y="187.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">5</tspan></text>
+  <circle cx="295.6" cy="182.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <line x1="80.7" y1="170.9" x2="118.4" y2="139.5" stroke="#1f70c1" stroke-width="1.9"/><polygon points="124.9,134.0 121.3,142.9 115.5,136.0" fill="#1f70c1"/>
+  <text x="92.8" y="145.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#1f70c1">50 GB</text>
+  <line x1="80.7" y1="193.1" x2="118.4" y2="224.5" stroke="#1f70c1" stroke-width="1.9"/><polygon points="124.9,230.0 115.5,228.0 121.3,221.1" fill="#1f70c1"/>
+  <text x="92.8" y="226.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#1f70c1">50 GB</text>
+  <line x1="179.1" y1="134.0" x2="208.0" y2="159.8" stroke="#c8961e" stroke-width="1.9"/><polygon points="213.8,165.0 205.0,163.1 210.9,156.5" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/><polygon points="219.6,170.2 210.9,168.3 216.7,161.7" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="209.3" y="145.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#c8961e">1 GB</text>
+  <line x1="179.1" y1="230.0" x2="213.3" y2="199.5" stroke="#1f70c1" stroke-width="1.9"/><polygon points="219.6,193.8 216.3,202.8 210.3,196.1" fill="#1f70c1"/>
+  <text x="211.3" y="228.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#1f70c1">500 GB</text>
+  <line x1="271.1" y1="182.0" x2="282.4" y2="182.0" stroke="#1f70c1" stroke-width="1.9"/><polygon points="290.9,182.0 282.4,186.5 282.4,177.5" fill="#1f70c1"/>
+  <text x="50" y="313" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#595959">Region graph:</text>
+  <rect x="162" y="290" width="38" height="36" rx="6" fill="#ffffff" stroke="#6c8ebf" stroke-width="1.8"/>
+  <text x="181" y="313" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="15" fill="#7f7f7f">R<tspan dy="3" font-style="normal" font-size="10.5">1</tspan></text>
+  <path d="M 200,300 C 234,284 234,332 206,317" fill="none" stroke="#c8961e" stroke-width="1.8"/>
+  <polygon points="201,315 210,314 207,322" fill="#c8961e"/>
+  <text x="236" y="305" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#c8961e">1 GB</text>
+  <text x="236" y="320" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="11.5" font-weight="700" fill="#b85450">cycle</text>
+  <text x="540" y="74" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#1a1a1a">(b) Fixed cut before <tspan font-family="Georgia, serif" font-style="italic" font-weight="400">v</tspan><tspan dy="3" font-size="10.5" font-weight="400">4</tspan></text>
+  <text x="540" y="92" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="12.5" font-weight="700" fill="#c8961e">501 GB materialized</text>
+  <rect x="388" y="106" width="154" height="152" rx="10" fill="none" stroke="#7f7f7f" stroke-width="1.5" stroke-dasharray="3,4"/>
+  <text x="402" y="124" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#7f7f7f">R<tspan dy="3" font-style="normal" font-size="10">1</tspan></text>
+  <rect x="576" y="153" width="128" height="58" rx="10" fill="none" stroke="#7f7f7f" stroke-width="1.5" stroke-dasharray="3,4"/>
+  <text x="696" y="148" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#7f7f7f">R<tspan dy="3" font-style="normal" font-size="10">2</tspan></text>
+  <circle cx="416.0" cy="182.0" r="18.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="416.0" y="187.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">1</tspan></text>
+  <circle cx="436.5" cy="172.9" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="436.5" cy="191.1" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="512.0" cy="134.0" r="18.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="512.0" y="139.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">2</tspan></text>
+  <circle cx="489.6" cy="134.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="534.4" cy="134.0" r="4.2" fill="#cc0000" stroke="#660000" stroke-width="1.2"/>
+  <circle cx="512.0" cy="230.0" r="18.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="512.0" y="235.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">3</tspan></text>
+  <circle cx="489.6" cy="230.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="534.4" cy="230.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="604.0" cy="182.0" r="18.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="604.0" y="187.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">4</tspan></text>
+  <circle cx="583.8" cy="172.3" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="583.8" cy="191.7" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="626.4" cy="182.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="678.0" cy="182.0" r="18.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="678.0" y="187.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">5</tspan></text>
+  <circle cx="655.6" cy="182.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <line x1="440.7" y1="170.9" x2="478.4" y2="139.5" stroke="#1f70c1" stroke-width="1.9"/><polygon points="484.9,134.0 481.3,142.9 475.5,136.0" fill="#1f70c1"/>
+  <text x="452.8" y="145.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#1f70c1">50 GB</text>
+  <line x1="440.7" y1="193.1" x2="478.4" y2="224.5" stroke="#1f70c1" stroke-width="1.9"/><polygon points="484.9,230.0 475.5,228.0 481.3,221.1" fill="#1f70c1"/>
+  <text x="452.8" y="226.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#1f70c1">50 GB</text>
+  <line x1="539.1" y1="134.0" x2="568.0" y2="159.8" stroke="#c8961e" stroke-width="1.9"/><polygon points="573.8,165.0 565.0,163.1 570.9,156.5" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/><polygon points="579.6,170.2 570.9,168.3 576.7,161.7" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="569.3" y="145.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#c8961e">1 GB</text>
+  <line x1="539.1" y1="230.0" x2="568.0" y2="204.2" stroke="#c8961e" stroke-width="1.9"/><polygon points="573.8,199.0 570.9,207.5 565.0,200.9" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/><polygon points="579.6,193.8 576.7,202.3 570.9,195.7" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="571.3" y="228.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#c8961e">500 GB</text>
+  <line x1="631.1" y1="182.0" x2="642.4" y2="182.0" stroke="#1f70c1" stroke-width="1.9"/><polygon points="650.9,182.0 642.4,186.5 642.4,177.5" fill="#1f70c1"/>
+  <text x="410" y="313" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#595959">Region graph:</text>
+  <rect x="500" y="290" width="38" height="36" rx="6" fill="#ffffff" stroke="#6c8ebf" stroke-width="1.8"/>
+  <text x="519" y="313" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="15" fill="#7f7f7f">R<tspan dy="3" font-style="normal" font-size="10.5">1</tspan></text>
+  <line x1="538.0" y1="308.0" x2="598.4" y2="308.0" stroke="#c8961e" stroke-width="1.9"/><polygon points="606.2,308.0 598.4,312.4 598.4,303.6" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/><polygon points="614.0,308.0 606.2,312.4 606.2,303.6" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="576.0" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#c8961e">500 + 1 GB</text>
+  <rect x="614" y="290" width="38" height="36" rx="6" fill="#ffffff" stroke="#6c8ebf" stroke-width="1.8"/>
+  <text x="633" y="313" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="15" fill="#7f7f7f">R<tspan dy="3" font-style="normal" font-size="10.5">2</tspan></text>
+  <text x="900" y="74" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#1a1a1a">(c) Pasta cost-based cut</text>
+  <text x="900" y="92" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="12.5" font-weight="700" fill="#2e7d32">51 GB materialized</text>
+  <path d="M 749,158 L 848,106 L 899,106 L 899,156 L 799,206 L 749,206 Z" fill="none" stroke="#7f7f7f" stroke-width="1.5" stroke-dasharray="3,4" stroke-linejoin="round"/>
+  <text x="762" y="124" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#7f7f7f">R<tspan dy="3" font-style="normal" font-size="10">1</tspan></text>
+  <path d="M 848,208 L 942,154 L 1064,154 L 1064,208 L 898,256 L 848,256 Z" fill="none" stroke="#7f7f7f" stroke-width="1.5" stroke-dasharray="3,4" stroke-linejoin="round"/>
+  <text x="1058" y="148" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#7f7f7f">R<tspan dy="3" font-style="normal" font-size="10">2</tspan></text>
+  <circle cx="776.0" cy="182.0" r="18.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="776.0" y="187.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">1</tspan></text>
+  <circle cx="796.5" cy="172.9" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="796.5" cy="191.1" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="872.0" cy="134.0" r="18.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="872.0" y="139.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">2</tspan></text>
+  <circle cx="849.6" cy="134.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="894.4" cy="134.0" r="4.2" fill="#cc0000" stroke="#660000" stroke-width="1.2"/>
+  <circle cx="872.0" cy="230.0" r="18.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="872.0" y="235.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">3</tspan></text>
+  <circle cx="849.6" cy="230.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="894.4" cy="230.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="964.0" cy="182.0" r="18.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="964.0" y="187.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">4</tspan></text>
+  <circle cx="943.8" cy="172.3" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="943.8" cy="191.7" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="986.4" cy="182.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="1038.0" cy="182.0" r="18.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="1038.0" y="187.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">5</tspan></text>
+  <circle cx="1015.6" cy="182.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <line x1="800.7" y1="170.9" x2="838.4" y2="139.5" stroke="#1f70c1" stroke-width="1.9"/><polygon points="844.9,134.0 841.3,142.9 835.5,136.0" fill="#1f70c1"/>
+  <text x="812.8" y="145.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#1f70c1">50 GB</text>
+  <line x1="800.7" y1="193.1" x2="832.9" y2="220.0" stroke="#c8961e" stroke-width="1.9"/><polygon points="838.9,225.0 830.1,223.4 835.8,216.6" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/><polygon points="844.9,230.0 836.1,228.4 841.7,221.6" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="812.7" y="228.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#c8961e">50 GB</text>
+  <line x1="899.1" y1="134.0" x2="928.0" y2="159.8" stroke="#c8961e" stroke-width="1.9"/><polygon points="933.8,165.0 925.0,163.1 930.9,156.5" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/><polygon points="939.6,170.2 930.9,168.3 936.7,161.7" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="929.3" y="145.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#c8961e">1 GB</text>
+  <line x1="899.1" y1="230.0" x2="933.3" y2="199.5" stroke="#1f70c1" stroke-width="1.9"/><polygon points="939.6,193.8 936.3,202.8 930.3,196.1" fill="#1f70c1"/>
+  <text x="931.3" y="228.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#1f70c1">500 GB</text>
+  <line x1="991.1" y1="182.0" x2="1002.4" y2="182.0" stroke="#1f70c1" stroke-width="1.9"/><polygon points="1010.9,182.0 1002.4,186.5 1002.4,177.5" fill="#1f70c1"/>
+  <text x="770" y="313" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#595959">Region graph:</text>
+  <rect x="860" y="290" width="38" height="36" rx="6" fill="#ffffff" stroke="#6c8ebf" stroke-width="1.8"/>
+  <text x="879" y="313" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="15" fill="#7f7f7f">R<tspan dy="3" font-style="normal" font-size="10.5">1</tspan></text>
+  <line x1="898.0" y1="308.0" x2="958.4" y2="308.0" stroke="#c8961e" stroke-width="1.9"/><polygon points="966.2,308.0 958.4,312.4 958.4,303.6" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/><polygon points="974.0,308.0 966.2,312.4 966.2,303.6" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="936.0" y="300" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#c8961e">50 + 1 GB</text>
+  <rect x="974" y="290" width="38" height="36" rx="6" fill="#ffffff" stroke="#6c8ebf" stroke-width="1.8"/>
+  <text x="993" y="313" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="15" fill="#7f7f7f">R<tspan dy="3" font-style="normal" font-size="10.5">2</tspan></text>
+  <line x1="360" y1="60" x2="360" y2="336" stroke="#e5e5e5" stroke-width="1.2"/>
+  <line x1="720" y1="60" x2="720" y2="336" stroke="#e5e5e5" stroke-width="1.2"/>
+</svg>

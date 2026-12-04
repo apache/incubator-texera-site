@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 630" role="img" aria-label="Materialized vs. Pipelined Execution in Apache Texera">
+  <rect width="1120" height="630" fill="#ffffff"/>
+  <g transform="translate(40, 162)">
+<rect width="1040" height="306" fill="#ffffff"/>
+  <line x1="312.0" y1="18.0" x2="340.4" y2="18.0" stroke="#c8961e" stroke-width="1.9"/><polygon points="348.2,18.0 340.4,22.4 340.4,13.6" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/><polygon points="356.0,18.0 348.2,22.4 348.2,13.6" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="364" y="22" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#c8961e">materialized edge</text>
+  <line x1="514.0" y1="18.0" x2="549.5" y2="18.0" stroke="#1f70c1" stroke-width="1.9"/><polygon points="558.0,18.0 549.5,22.5 549.5,13.5" fill="#1f70c1"/>
+  <text x="566" y="22" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#1f70c1">pipelined edge</text>
+  <text x="261" y="52" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1a1a1a">(a) Materialized execution</text>
+  <circle cx="84.0" cy="96.0" r="21.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="84.0" y="101.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">1</tspan></text>
+  <circle cx="108.9" cy="96.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <text x="84.0" y="133.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">Read</text>
+  <text x="84.0" y="147.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">Logs</text>
+  <circle cx="202.0" cy="96.0" r="21.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="202.0" y="101.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">2</tspan></text>
+  <circle cx="177.1" cy="96.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="226.9" cy="96.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <text x="202.0" y="133.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">Unpack &amp;</text>
+  <text x="202.0" y="147.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">Embed</text>
+  <circle cx="320.0" cy="96.0" r="21.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="320.0" y="101.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">3</tspan></text>
+  <circle cx="295.1" cy="96.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="344.9" cy="96.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <text x="320.0" y="133.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">LLM</text>
+  <text x="320.0" y="147.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">Judge</text>
+  <circle cx="438.0" cy="96.0" r="21.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="438.0" y="101.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">4</tspan></text>
+  <circle cx="413.1" cy="96.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <text x="438.0" y="133.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">Inspect</text>
+  <text x="438.0" y="147.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">Failures</text>
+  <line x1="113.6" y1="96.0" x2="156.8" y2="96.0" stroke="#c8961e" stroke-width="1.9"/><polygon points="164.6,96.0 156.8,100.4 156.8,91.6" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/><polygon points="172.4,96.0 164.6,100.4 164.6,91.6" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="143.0" y="87" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#c8961e">50 GB</text>
+  <line x1="231.6" y1="96.0" x2="274.8" y2="96.0" stroke="#c8961e" stroke-width="1.9"/><polygon points="282.6,96.0 274.8,100.4 274.8,91.6" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/><polygon points="290.4,96.0 282.6,100.4 282.6,91.6" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="261.0" y="87" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#c8961e">500 GB</text>
+  <line x1="349.6" y1="96.0" x2="392.8" y2="96.0" stroke="#c8961e" stroke-width="1.9"/><polygon points="400.6,96.0 392.8,100.4 392.8,91.6" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/><polygon points="408.4,96.0 400.6,100.4 400.6,91.6" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="70" y="184" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.5" fill="#1a1a1a">v<tspan dy="3" font-style="normal" font-size="9.5">1</tspan></text>
+  <text x="70" y="208" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.5" fill="#1a1a1a">v<tspan dy="3" font-style="normal" font-size="9.5">2</tspan></text>
+  <text x="70" y="232" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.5" fill="#1a1a1a">v<tspan dy="3" font-style="normal" font-size="9.5">3</tspan></text>
+  <text x="70" y="256" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.5" fill="#1a1a1a">v<tspan dy="3" font-style="normal" font-size="9.5">4</tspan></text>
+  <rect x="82" y="172" width="82" height="16" rx="4.5" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.4"/>
+  <line x1="168" y1="174" x2="168" y2="210" stroke="#b5b5b5" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <rect x="172" y="196" width="108" height="16" rx="4.5" fill="#d5e8d4" stroke="#82b366" stroke-width="1.4"/>
+  <line x1="284" y1="198" x2="284" y2="234" stroke="#b5b5b5" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <rect x="288" y="220" width="120" height="16" rx="4.5" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.4"/>
+  <line x1="412" y1="222" x2="412" y2="258" stroke="#b5b5b5" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <rect x="416" y="244" width="38" height="16" rx="4.5" fill="#fff2cc" stroke="#d6b656" stroke-width="1.4"/>
+  <line x1="422" y1="262" x2="422" y2="272" stroke="#c8961e" stroke-width="1.3" stroke-dasharray="2,2"/>
+  <text x="422" y="294" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="11.5" fill="#c8961e">first output</text>
+  <line x1="82.0" y1="274.0" x2="461.0" y2="274.0" stroke="#4d4d4d" stroke-width="1.5"/><polyline points="460.0,270.0 468.0,274.0 460.0,278.0" fill="none" stroke="#4d4d4d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="287.0" y="294" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="13" fill="#4d4d4d">time</text>
+  <text x="781" y="52" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1a1a1a">(b) Pipelined execution</text>
+  <rect x="571" y="66" width="420" height="90" rx="9" fill="none" stroke="#7f7f7f" stroke-width="1.5" stroke-dasharray="3,4"/>
+  <circle cx="604.0" cy="96.0" r="21.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="604.0" y="101.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">1</tspan></text>
+  <circle cx="628.9" cy="96.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <text x="604.0" y="133.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">Read</text>
+  <text x="604.0" y="147.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">Logs</text>
+  <circle cx="722.0" cy="96.0" r="21.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="722.0" y="101.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">2</tspan></text>
+  <circle cx="697.1" cy="96.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="746.9" cy="96.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <text x="722.0" y="133.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">Unpack &amp;</text>
+  <text x="722.0" y="147.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">Embed</text>
+  <circle cx="840.0" cy="96.0" r="21.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="840.0" y="101.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">3</tspan></text>
+  <circle cx="815.1" cy="96.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <circle cx="864.9" cy="96.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <text x="840.0" y="133.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">LLM</text>
+  <text x="840.0" y="147.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">Judge</text>
+  <circle cx="958.0" cy="96.0" r="21.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="958.0" y="101.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1a1a1a">v<tspan dy="4" font-style="normal" font-size="11">4</tspan></text>
+  <circle cx="933.1" cy="96.0" r="4.2" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.2"/>
+  <text x="958.0" y="133.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">Inspect</text>
+  <text x="958.0" y="147.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">Failures</text>
+  <line x1="633.6" y1="96.0" x2="683.9" y2="96.0" stroke="#1f70c1" stroke-width="1.9"/><polygon points="692.4,96.0 683.9,100.5 683.9,91.5" fill="#1f70c1"/>
+  <text x="663.0" y="87" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#1f70c1">50 GB</text>
+  <line x1="751.6" y1="96.0" x2="801.9" y2="96.0" stroke="#1f70c1" stroke-width="1.9"/><polygon points="810.4,96.0 801.9,100.5 801.9,91.5" fill="#1f70c1"/>
+  <text x="781.0" y="87" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#1f70c1">500 GB</text>
+  <line x1="869.6" y1="96.0" x2="919.9" y2="96.0" stroke="#1f70c1" stroke-width="1.9"/><polygon points="928.4,96.0 919.9,100.5 919.9,91.5" fill="#1f70c1"/>
+  <text x="590" y="184" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.5" fill="#1a1a1a">v<tspan dy="3" font-style="normal" font-size="9.5">1</tspan></text>
+  <text x="590" y="208" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.5" fill="#1a1a1a">v<tspan dy="3" font-style="normal" font-size="9.5">2</tspan></text>
+  <text x="590" y="232" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.5" fill="#1a1a1a">v<tspan dy="3" font-style="normal" font-size="9.5">3</tspan></text>
+  <text x="590" y="256" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.5" fill="#1a1a1a">v<tspan dy="3" font-style="normal" font-size="9.5">4</tspan></text>
+  <rect x="602" y="172" width="165" height="16" rx="4.5" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.4"/>
+  <rect x="616" y="196" width="178" height="16" rx="4.5" fill="#d5e8d4" stroke="#82b366" stroke-width="1.4"/>
+  <rect x="630" y="220" width="196" height="16" rx="4.5" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.4"/>
+  <rect x="644" y="244" width="194" height="16" rx="4.5" fill="#fff2cc" stroke="#d6b656" stroke-width="1.4"/>
+  <polyline points="848,174 854,174 854,258 848,258" fill="none" stroke="#595959" stroke-width="1.4"/>
+  <text x="861" y="220.0" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="12.5" fill="#595959">concurrent</text>
+  <line x1="648" y1="262" x2="648" y2="272" stroke="#1f70c1" stroke-width="1.3" stroke-dasharray="2,2"/>
+  <text x="656" y="294" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="11.5" fill="#1f70c1">first output</text>
+  <line x1="602.0" y1="274.0" x2="981.0" y2="274.0" stroke="#4d4d4d" stroke-width="1.5"/><polyline points="980.0,270.0 988.0,274.0 980.0,278.0" fill="none" stroke="#4d4d4d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="807.0" y="294" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="13" fill="#4d4d4d">time</text>
+  <line x1="518" y1="42" x2="518" y2="294" stroke="#e5e5e5" stroke-width="1.2"/>
+  </g>
+</svg>
