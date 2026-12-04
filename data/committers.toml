@@ -92,7 +92,7 @@ name = "Shengquan Ni"
 lastname = "Ni"
 id = "shengquan"
 github = "shengquan-ni"
-affiliation = "UCI"
+affiliation = "Google"
 group = "ppmc"
 
 [[people]]
@@ -136,6 +136,14 @@ affiliation = "Snowflake"
 group = "ppmc"
 
 # --- Committers (excluding PPMC) ------------------------------------------
+
+[[people]]
+name = "Matthew Ball"
+lastname = "Ball"
+id = "Ma77Ball"
+github = "Ma77Ball"
+affiliation = "UCI"
+group = "committer"
 
 [[people]]
 name = "Meng Wang"
