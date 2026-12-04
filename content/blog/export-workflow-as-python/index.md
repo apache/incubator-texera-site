@@ -59,7 +59,7 @@ Exporting a Workflow
 <div style="height: 3px; width: 60px; background: #14110f; margin: 0 0 22px;"></div>
 
 <p style="font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 17px; margin: 0 0 18px;">
-In the workspace toolbar there is a button marked with a code icon, titled <b>export as Python script</b>. It sends the workflow the user currently has open to the compiling service and shows the script that comes back. One button beside it downloads a zip, and another copies the script. Nothing about the workflow changes, and nothing has to be running first.
+In the workspace toolbar there is a button marked with a code icon, titled <b>export as Python script</b>. It sends the workflow the user currently has open to the compiling service and shows the script that comes back. One button beside it downloads a zip, and another copies the script. Nothing about the workflow changes, and nothing has to be running first. A <a style="color: #c8451f; font-weight: bold;" href="https://www.youtube.com/watch?v=XbceU_G-Qno">short video</a> walks through exporting a five-operator Iris workflow and running it locally.
 </p>
 
 <div style="margin: 34px 0;">
