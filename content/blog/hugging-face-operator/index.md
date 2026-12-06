@@ -236,6 +236,21 @@ Under the Hood
 This section covers how the operator is put together. Nothing in it is needed in order to use the operator.
 </p>
 
+<h3 style="font-family: Georgia,'Times New Roman',serif; font-weight: 900; font-size: 22px; margin: 30px 0 10px;">The path of a request</h3>
+
+<p style="font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 17px; margin: 0 0 18px;">
+Using the operator touches the gateway, two parts of the computation tier, and two services outside Texera. The diagram follows both halves of that: choosing a task and a model, and running the workflow.
+</p>
+
+<div style="margin: 34px 0;">
+  <img src="/images/blog_hero/hugging-face-operator-architecture-diagram.png" alt="A nine step diagram of the Hugging Face operator in Texera. The user chooses a task and a model through the gateway, and the Texera web application reads the task and model lists from the Hugging Face Hub. The user then runs the workflow, and the operator in a computing unit finds live providers on the Hub once per input batch, sends each row to an inference provider through the Hugging Face router, and stores the results in a new column, which is shown to the user." style="width: 100%; max-width: 900px; height: auto; display: block; margin: 0 auto; border-radius: 12px;">
+  <p style="font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 14px; color: #5b5347; margin: 12px 0 0; text-align: center;">The operator's two request paths: picking a model, and running the workflow.</p>
+</div>
+
+<p style="font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 17px; margin: 0 0 18px;">
+Choosing a task and a model (1) sends a request through the gateway to the Texera web application (2), which reads the task and model lists from the Hugging Face Hub (3). Running the workflow (4) starts the operator in a computing unit (5). There it asks the Hub, once per input batch, which inference providers are live for the chosen model (6), sends each row to a provider through Hugging Face's router (7), and stores the answers in a new column of the workflow's results (8). The editor then shows those results (9).
+</p>
+
 <h3 style="font-family: Georgia,'Times New Roman',serif; font-weight: 900; font-size: 22px; margin: 30px 0 10px;">Generated Python, one task family at a time</h3>
 
 <p style="font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 17px; margin: 0 0 18px;">
