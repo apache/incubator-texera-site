@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 630" role="img" aria-label="Materialized vs. Pipelined Execution in Apache Texera">
+  <rect width="1120" height="630" fill="#ffffff"/>
+  <g transform="translate(40, 153)">
+  <rect width="1040" height="324" fill="#ffffff"/>
+  <line x1="128.0" y1="20.0" x2="158.8" y2="20.0" stroke="#c8961e" stroke-width="1.9"/><polygon points="166.4,20.0 158.8,24.3 158.8,15.7" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/><polygon points="174.0,20.0 166.4,24.3 166.4,15.7" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="182" y="24" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#9a6700" font-weight="700">materialized edge (write to storage)</text>
+  <line x1="438.0" y1="20.0" x2="474.0" y2="20.0" stroke="#1f70c1" stroke-width="1.9"/><polygon points="482.0,20.0 474.0,24.2 474.0,15.8" fill="#1f70c1"/>
+  <text x="490" y="24" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1f70c1" font-weight="700">pipelined edge (pass directly)</text>
+  <rect x="708" y="12" width="24" height="16" rx="4" fill="#f3f9ff" stroke="#1f70c1" stroke-width="1.3" stroke-dasharray="3,3"/>
+  <text x="740" y="24" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#1a1a1a">run concurrently</text>
+  <line x1="20" y1="40" x2="1020" y2="40" stroke="#e0dcd3" stroke-width="1.1"/>
+  <line x1="520" y1="48" x2="520" y2="310" stroke="#e5e5e5" stroke-width="1.2"/>
+  <text x="260" y="64" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1a1a1a">(a) Materialized execution</text>
+  <line x1="108.0" y1="104.0" x2="147.6" y2="104.0" stroke="#c8961e" stroke-width="1.9"/><polygon points="154.8,104.0 147.6,108.0 147.6,100.0" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/><polygon points="162.0,104.0 154.8,108.0 154.8,100.0" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="135.0" y="94" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#9a6700">50 GB</text>
+  <line x1="234.0" y1="104.0" x2="273.6" y2="104.0" stroke="#c8961e" stroke-width="1.9"/><polygon points="280.8,104.0 273.6,108.0 273.6,100.0" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/><polygon points="288.0,104.0 280.8,108.0 280.8,100.0" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="261.0" y="94" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#9a6700">500 GB</text>
+  <line x1="360.0" y1="104.0" x2="399.6" y2="104.0" stroke="#c8961e" stroke-width="1.9"/><polygon points="406.8,104.0 399.6,108.0 399.6,100.0" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/><polygon points="414.0,104.0 406.8,108.0 406.8,100.0" fill="#ffffff" stroke="#c8961e" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="38.0" y="88.0" width="68.0" height="32.0" rx="16.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="72.0" y="108.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#1a1a1a">Read</text>
+  <text x="72.0" y="135" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#595959">Agent Logs</text>
+  <rect x="164.0" y="88.0" width="68.0" height="32.0" rx="16.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="198.0" y="108.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#1a1a1a">Embed</text>
+  <text x="198.0" y="135" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#595959">Unpack &amp; Embed</text>
+  <rect x="290.0" y="88.0" width="68.0" height="32.0" rx="16.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="324.0" y="108.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#1a1a1a">Judge</text>
+  <text x="324.0" y="135" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#595959">LLM Judge</text>
+  <rect x="416.0" y="88.0" width="68.0" height="32.0" rx="16.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="450.0" y="108.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#1a1a1a">Inspect</text>
+  <text x="450.0" y="135" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#595959">Inspect Failures</text>
+  <text x="82" y="190" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1a1a1a">Read</text>
+  <rect x="92" y="178" width="82" height="16" rx="4.5" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.4"/>
+  <line x1="176" y1="180" x2="176" y2="217" stroke="#b5b5b5" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <text x="82" y="215" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1a1a1a">Embed</text>
+  <rect x="178" y="203" width="108" height="16" rx="4.5" fill="#d5e8d4" stroke="#82b366" stroke-width="1.4"/>
+  <line x1="288" y1="205" x2="288" y2="242" stroke="#b5b5b5" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <text x="82" y="240" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1a1a1a">Judge</text>
+  <rect x="290" y="228" width="150" height="16" rx="4.5" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.4"/>
+  <line x1="442" y1="230" x2="442" y2="267" stroke="#b5b5b5" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <text x="82" y="265" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1a1a1a">Inspect</text>
+  <rect x="444" y="253" width="32" height="16" rx="4.5" fill="#fff2cc" stroke="#d6b656" stroke-width="1.4"/>
+  <line x1="450" y1="271" x2="450" y2="286" stroke="#c8961e" stroke-width="1.4" stroke-dasharray="2,2"/>
+  <text x="450" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="11.5" font-weight="700" fill="#9a6700">first output</text>
+  <line x1="92.0" y1="286.0" x2="486.5" y2="286.0" stroke="#4d4d4d" stroke-width="1.5"/><polyline points="480.5,289.9 488.0,286.0 480.5,282.1" fill="none" stroke="#4d4d4d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="276" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="12.5" fill="#4d4d4d">time</text>
+  <text x="780" y="64" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1a1a1a">(b) Pipelined execution</text>
+  <rect x="546" y="76" width="468" height="72" rx="10" fill="#f5faff" stroke="#1f70c1" stroke-width="1.4" stroke-dasharray="4,4"/>
+  <line x1="628.0" y1="104.0" x2="674.2" y2="104.0" stroke="#1f70c1" stroke-width="1.9"/><polygon points="682.0,104.0 674.2,108.1 674.2,99.9" fill="#1f70c1"/>
+  <text x="655.0" y="94" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#1f70c1">50 GB</text>
+  <line x1="754.0" y1="104.0" x2="800.2" y2="104.0" stroke="#1f70c1" stroke-width="1.9"/><polygon points="808.0,104.0 800.2,108.1 800.2,99.9" fill="#1f70c1"/>
+  <text x="781.0" y="94" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#1f70c1">500 GB</text>
+  <line x1="880.0" y1="104.0" x2="926.2" y2="104.0" stroke="#1f70c1" stroke-width="1.9"/><polygon points="934.0,104.0 926.2,108.1 926.2,99.9" fill="#1f70c1"/>
+  <rect x="558.0" y="88.0" width="68.0" height="32.0" rx="16.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="592.0" y="108.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#1a1a1a">Read</text>
+  <text x="592.0" y="135" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#595959">Agent Logs</text>
+  <rect x="684.0" y="88.0" width="68.0" height="32.0" rx="16.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="718.0" y="108.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#1a1a1a">Embed</text>
+  <text x="718.0" y="135" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#595959">Unpack &amp; Embed</text>
+  <rect x="810.0" y="88.0" width="68.0" height="32.0" rx="16.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="844.0" y="108.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#1a1a1a">Judge</text>
+  <text x="844.0" y="135" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#595959">LLM Judge</text>
+  <rect x="936.0" y="88.0" width="68.0" height="32.0" rx="16.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="970.0" y="108.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" fill="#1a1a1a">Inspect</text>
+  <text x="970.0" y="135" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#595959">Inspect Failures</text>
+  <text x="602" y="190" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1a1a1a">Read</text>
+  <rect x="612" y="178" width="144" height="16" rx="4.5" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.4"/>
+  <text x="602" y="215" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1a1a1a">Embed</text>
+  <rect x="626" y="203" width="152" height="16" rx="4.5" fill="#d5e8d4" stroke="#82b366" stroke-width="1.4"/>
+  <text x="602" y="240" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1a1a1a">Judge</text>
+  <rect x="640" y="228" width="160" height="16" rx="4.5" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.4"/>
+  <text x="602" y="265" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1a1a1a">Inspect</text>
+  <rect x="654" y="253" width="158" height="16" rx="4.5" fill="#fff2cc" stroke="#d6b656" stroke-width="1.4"/>
+  <polyline points="824,180 831,180 831,267 824,267" fill="none" stroke="#595959" stroke-width="1.4"/>
+  <text x="839" y="222" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="12" font-weight="700" fill="#595959">concurrent</text>
+  <text x="839" y="238" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="11" fill="#595959">(paced to bottleneck)</text>
+  <line x1="658" y1="271" x2="658" y2="286" stroke="#1f70c1" stroke-width="1.4" stroke-dasharray="2,2"/>
+  <text x="662" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="11.5" font-weight="700" fill="#1f70c1">first output</text>
+  <line x1="612.0" y1="286.0" x2="994.5" y2="286.0" stroke="#4d4d4d" stroke-width="1.5"/><polyline points="988.5,289.9 996.0,286.0 988.5,282.1" fill="none" stroke="#4d4d4d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="820" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="12.5" fill="#4d4d4d">time</text>
+  </g>
+</svg>
