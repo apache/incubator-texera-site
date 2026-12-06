@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 452" role="img" aria-label="Five physical handoff patterns for a logical edge A to B">
+  <rect width="1080" height="452" fill="#ffffff"/>
+  <text x="78" y="28" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#595959">Logical edge:</text>
+  <circle cx="168.0" cy="24.0" r="10.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="168.0" y="28.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1a1a1a">A</text>
+  <line x1="180.5" y1="24.0" x2="203.0" y2="24.0" stroke="#1a1a1a" stroke-width="1.6"/><polygon points="209.0,24.0 203.0,27.0 203.0,21.0" fill="#1a1a1a"/>
+  <circle cx="222.0" cy="24.0" r="10.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="222.0" y="28.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#1a1a1a">B</text>
+  <line x1="248" y1="12" x2="248" y2="36" stroke="#e0dcd3" stroke-width="1.2"/>
+  <circle cx="270.0" cy="24.0" r="4.1" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.1"/>
+  <text x="280" y="28" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">non-blocking</text>
+  <circle cx="372.0" cy="24.0" r="4.1" fill="#cc0000" stroke="#660000" stroke-width="1.2"/>
+  <text x="382" y="28" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">blocking (needs all input)</text>
+  <line x1="538.0" y1="24.0" x2="563.0" y2="24.0" stroke="#1f70c1" stroke-width="1.9"/><polygon points="570.0,24.0 563.0,27.5 563.0,20.5" fill="#1f70c1"/>
+  <text x="578" y="28" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#1f70c1">pipelined</text>
+  <line x1="650.0" y1="24.0" x2="670.8" y2="24.0" stroke="#c8961e" stroke-width="1.7"/><polygon points="677.4,24.0 670.8,27.6 670.8,20.4" fill="#ffffff" stroke="#c8961e" stroke-width="1.45" stroke-linejoin="round"/><polygon points="684.0,24.0 677.4,27.6 677.4,20.4" fill="#ffffff" stroke="#c8961e" stroke-width="1.45" stroke-linejoin="round"/>
+  <text x="692" y="28" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" fill="#9a6700">materialized</text>
+  <rect x="786" y="16.5" width="20" height="15" rx="3" fill="none" stroke="#7f7f7f" stroke-width="1.4" stroke-dasharray="3,3"/>
+  <text x="813" y="28" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">worker</text>
+  <rect x="874" y="16.5" width="22" height="15" rx="3" fill="#f3faf5" stroke="#2e7d32" stroke-width="1.4" stroke-dasharray="3,3"/>
+  <text x="903" y="28" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1a1a1a">concurrent group</text>
+  <line x1="20" y1="48" x2="1060" y2="48" stroke="#e0dcd3" stroke-width="1.2"/>
+  <line x1="360" y1="58" x2="360" y2="222" stroke="#e5e5e5" stroke-width="1.2"/>
+  <line x1="720" y1="58" x2="720" y2="222" stroke="#e5e5e5" stroke-width="1.2"/>
+  <circle cx="125.3" cy="71.7" r="10.2" fill="#edf4fc" stroke="#1f70c1" stroke-width="1.6"/>
+  <text x="125.3" y="75.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#1f70c1">1</text>
+  <text x="143.0" y="76.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#1f70c1">1-to-1 In-Thread</text>
+  <text x="180" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="11.5" fill="#595959">operator fusion or in-thread iterators</text>
+  <rect x="76" y="111" width="208" height="36" rx="18" fill="#edf4fc" stroke="#1f70c1" stroke-width="1.5"/>
+  <line x1="129.0" y1="129.0" x2="223.8" y2="129.0" stroke="#1f70c1" stroke-width="1.9"/><polygon points="231.0,129.0 223.8,132.6 223.8,125.4" fill="#1f70c1"/>
+  <text x="180" y="123.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#1f70c1">same thread</text>
+  <circle cx="113.0" cy="129.0" r="13.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="113.0" y="133.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">A<tspan dy="3" font-size="9.2" font-weight="600">1</tspan></text>
+  <circle cx="247.0" cy="129.0" r="13.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="247.0" y="133.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">B<tspan dy="3" font-size="9.2" font-weight="600">1</tspan></text>
+  <rect x="76" y="156" width="208" height="36" rx="18" fill="#edf4fc" stroke="#1f70c1" stroke-width="1.5"/>
+  <line x1="129.0" y1="174.0" x2="223.8" y2="174.0" stroke="#1f70c1" stroke-width="1.9"/><polygon points="231.0,174.0 223.8,177.6 223.8,170.4" fill="#1f70c1"/>
+  <circle cx="113.0" cy="174.0" r="13.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="113.0" y="178.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">A<tspan dy="3" font-size="9.2" font-weight="600">2</tspan></text>
+  <circle cx="247.0" cy="174.0" r="13.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="247.0" y="178.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">B<tspan dy="3" font-size="9.2" font-weight="600">2</tspan></text>
+  <text x="180" y="213" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#595959">Same thread runs A and B; no queue</text>
+  <circle cx="464.6" cy="71.7" r="10.2" fill="#edf4fc" stroke="#1f70c1" stroke-width="1.6"/>
+  <text x="464.6" y="75.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#1f70c1">2</text>
+  <text x="482.3" y="76.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#1f70c1">1-to-1 Across Workers</text>
+  <text x="540" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="11.5" fill="#595959">separate workers, 1-to-1 bounded queue</text>
+  <rect x="442" y="111" width="54" height="36" rx="6" fill="none" stroke="#7f7f7f" stroke-width="1.4" stroke-dasharray="3,3"/>
+  <rect x="584" y="111" width="54" height="36" rx="6" fill="none" stroke="#7f7f7f" stroke-width="1.4" stroke-dasharray="3,3"/>
+  <line x1="490.0" y1="129.0" x2="586.8" y2="129.0" stroke="#1f70c1" stroke-width="1.9"/><polygon points="594.0,129.0 586.8,132.6 586.8,125.4" fill="#1f70c1"/>
+  <text x="542" y="122.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#1f70c1">1-to-1 queue</text>
+  <circle cx="469.0" cy="129.0" r="13.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="469.0" y="133.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">A<tspan dy="3" font-size="9.2" font-weight="600">1</tspan></text>
+  <circle cx="484.5" cy="129.0" r="3.6" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.1"/>
+  <circle cx="611.0" cy="129.0" r="13.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="611.0" y="133.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">B<tspan dy="3" font-size="9.2" font-weight="600">1</tspan></text>
+  <rect x="442" y="156" width="54" height="36" rx="6" fill="none" stroke="#7f7f7f" stroke-width="1.4" stroke-dasharray="3,3"/>
+  <rect x="584" y="156" width="54" height="36" rx="6" fill="none" stroke="#7f7f7f" stroke-width="1.4" stroke-dasharray="3,3"/>
+  <line x1="490.0" y1="174.0" x2="586.8" y2="174.0" stroke="#1f70c1" stroke-width="1.9"/><polygon points="594.0,174.0 586.8,177.6 586.8,170.4" fill="#1f70c1"/>
+  <circle cx="469.0" cy="174.0" r="13.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="469.0" y="178.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">A<tspan dy="3" font-size="9.2" font-weight="600">2</tspan></text>
+  <circle cx="484.5" cy="174.0" r="3.6" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.1"/>
+  <circle cx="611.0" cy="174.0" r="13.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="611.0" y="178.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">B<tspan dy="3" font-size="9.2" font-weight="600">2</tspan></text>
+  <text x="540" y="213" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#595959">Concurrent workers; no cross-worker shuffle</text>
+  <circle cx="833.5" cy="71.7" r="10.2" fill="#fff7e2" stroke="#c8961e" stroke-width="1.6"/>
+  <text x="833.5" y="75.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#9a6700">3</text>
+  <text x="851.3" y="76.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#9a6700">Materialized Barrier</text>
+  <text x="900" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="11.5" fill="#595959">materialize full output before B starts</text>
+  <line x1="805.5" y1="131.0" x2="839.4" y2="137.4" stroke="#c8961e" stroke-width="1.7"/><polygon points="845.7,138.6 838.8,140.9 840.0,134.0" fill="#ffffff" stroke="#c8961e" stroke-width="1.45" stroke-linejoin="round"/><polygon points="852.0,139.8 845.1,142.1 846.3,135.2" fill="#ffffff" stroke="#c8961e" stroke-width="1.45" stroke-linejoin="round"/>
+  <line x1="805.5" y1="173.0" x2="839.4" y2="166.6" stroke="#c8961e" stroke-width="1.7"/><polygon points="845.7,165.4 840.0,170.0 838.8,163.1" fill="#ffffff" stroke="#c8961e" stroke-width="1.45" stroke-linejoin="round"/><polygon points="852.0,164.2 846.3,168.8 845.1,161.9" fill="#ffffff" stroke="#c8961e" stroke-width="1.45" stroke-linejoin="round"/>
+  <rect x="854" y="120" width="92" height="64" rx="7" fill="#fff7e2" stroke="#c8961e" stroke-width="1.7"/>
+  <text x="900" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.3" font-weight="700" fill="#9a6700">Materialized</text>
+  <text x="900" y="164" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.3" fill="#595959">full barrier</text>
+  <line x1="948.0" y1="152.0" x2="984.5" y2="127.0" stroke="#c8961e" stroke-width="1.7"/><polygon points="989.8,123.4 986.2,129.8 982.5,124.0" fill="#ffffff" stroke="#c8961e" stroke-width="1.45" stroke-linejoin="round"/><polygon points="995.0,119.8 991.4,126.2 987.7,120.4" fill="#ffffff" stroke="#c8961e" stroke-width="1.45" stroke-linejoin="round"/>
+  <line x1="948.0" y1="152.0" x2="982.2" y2="152.0" stroke="#c8961e" stroke-width="1.7"/><polygon points="988.6,152.0 982.2,155.5 982.2,148.5" fill="#ffffff" stroke="#c8961e" stroke-width="1.45" stroke-linejoin="round"/><polygon points="995.0,152.0 988.6,155.5 988.6,148.5" fill="#ffffff" stroke="#c8961e" stroke-width="1.45" stroke-linejoin="round"/>
+  <line x1="948.0" y1="152.0" x2="984.5" y2="177.0" stroke="#c8961e" stroke-width="1.7"/><polygon points="989.8,180.6 982.5,180.0 986.2,174.2" fill="#ffffff" stroke="#c8961e" stroke-width="1.45" stroke-linejoin="round"/><polygon points="995.0,184.2 987.7,183.6 991.4,177.8" fill="#ffffff" stroke="#c8961e" stroke-width="1.45" stroke-linejoin="round"/>
+  <circle cx="790.0" cy="131.0" r="13.2" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="790.0" y="135.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">A<tspan dy="3" font-size="9.2" font-weight="600">1</tspan></text>
+  <circle cx="790.0" cy="173.0" r="13.2" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="790.0" y="177.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">A<tspan dy="3" font-size="9.2" font-weight="600">2</tspan></text>
+  <circle cx="1010.0" cy="120.0" r="12.8" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="1010.0" y="124.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">B<tspan dy="3" font-size="9.2" font-weight="600">1</tspan></text>
+  <circle cx="1010.0" cy="152.0" r="12.8" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="1010.0" y="156.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">B<tspan dy="3" font-size="9.2" font-weight="600">2</tspan></text>
+  <circle cx="1010.0" cy="184.0" r="12.8" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="1010.0" y="188.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">B<tspan dy="3" font-size="9.2" font-weight="600">3</tspan></text>
+  <text x="900" y="213" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#595959">All A workers finish before any B starts</text>
+  <line x1="20" y1="230" x2="1060" y2="230" stroke="#e0dcd3" stroke-width="1.2"/>
+  <line x1="540" y1="242" x2="540" y2="438" stroke="#e5e5e5" stroke-width="1.2"/>
+  <circle cx="139.9" cy="253.7" r="10.2" fill="#edf7ee" stroke="#2e7d32" stroke-width="1.6"/>
+  <text x="139.9" y="257.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#146938">4</text>
+  <text x="157.6" y="258.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#146938">Cross-Shuffle Pipelined (Non-Blocking)</text>
+  <text x="270" y="277" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="11.5" fill="#595959">live redistribution inside one concurrent group</text>
+  <rect x="52" y="290" width="436" height="106" rx="10" fill="#f3faf5" stroke="#2e7d32" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <line x1="132.5" y1="321.0" x2="404.2" y2="311.2" stroke="#1f70c1" stroke-width="1.6"/><polygon points="411.0,311.0 404.3,314.6 404.1,307.8" fill="#1f70c1"/>
+  <line x1="132.5" y1="321.0" x2="404.2" y2="342.5" stroke="#1f70c1" stroke-width="1.6"/><polygon points="411.0,343.0 404.0,345.9 404.5,339.1" fill="#1f70c1"/>
+  <line x1="132.5" y1="321.0" x2="404.3" y2="373.7" stroke="#1f70c1" stroke-width="1.6"/><polygon points="411.0,375.0 403.7,377.0 405.0,370.4" fill="#1f70c1"/>
+  <line x1="132.5" y1="365.0" x2="404.3" y2="312.3" stroke="#1f70c1" stroke-width="1.6"/><polygon points="411.0,311.0 405.0,315.6 403.7,309.0" fill="#1f70c1"/>
+  <line x1="132.5" y1="365.0" x2="404.2" y2="343.5" stroke="#1f70c1" stroke-width="1.6"/><polygon points="411.0,343.0 404.5,346.9 404.0,340.1" fill="#1f70c1"/>
+  <line x1="132.5" y1="365.0" x2="404.2" y2="374.8" stroke="#1f70c1" stroke-width="1.6"/><polygon points="411.0,375.0 404.1,378.2 404.3,371.4" fill="#1f70c1"/>
+  <rect x="214" y="332" width="112" height="22" rx="5" fill="#ffffff" stroke="#1f70c1" stroke-width="1.2"/>
+  <text x="270" y="347" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#1f70c1">live shuffle</text>
+  <circle cx="114.0" cy="321.0" r="13.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="114.0" y="325.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">A<tspan dy="3" font-size="9.2" font-weight="600">1</tspan></text>
+  <circle cx="129.0" cy="321.0" r="3.8" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.1"/>
+  <circle cx="114.0" cy="365.0" r="13.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="114.0" y="369.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">A<tspan dy="3" font-size="9.2" font-weight="600">2</tspan></text>
+  <circle cx="129.0" cy="365.0" r="3.8" fill="#8c8c8c" stroke="#1a1a1a" stroke-width="1.1"/>
+  <circle cx="426.0" cy="311.0" r="12.8" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="426.0" y="315.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">B<tspan dy="3" font-size="9.2" font-weight="600">1</tspan></text>
+  <circle cx="426.0" cy="343.0" r="12.8" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="426.0" y="347.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">B<tspan dy="3" font-size="9.2" font-weight="600">2</tspan></text>
+  <circle cx="426.0" cy="375.0" r="12.8" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="426.0" y="379.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">B<tspan dy="3" font-size="9.2" font-weight="600">3</tspan></text>
+  <text x="270" y="416" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="600" fill="#1f70c1">hash &#183; round-robin &#183; gather (N &#8594; 1) &#183; broadcast &#183; range (known bounds)</text>
+  <text x="270" y="435" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#595959">Passes rows live across workers; zero storage write</text>
+  <circle cx="670.1" cy="253.7" r="10.2" fill="#f3edf7" stroke="#9673a6" stroke-width="1.6"/>
+  <text x="670.1" y="257.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="800" fill="#6d4c82">5</text>
+  <text x="687.9" y="258.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#6d4c82">Cross-Shuffle Pipelined (Blocking in RAM)</text>
+  <text x="810" y="277" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-style="italic" font-size="11.5" fill="#595959">blocking output handed off in memory (no storage write)</text>
+  <rect x="592" y="290" width="436" height="106" rx="10" fill="#f3faf5" stroke="#2e7d32" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <line x1="681.0" y1="314.0" x2="935.7" y2="314.0" stroke="#1f70c1" stroke-width="1.6"/><polygon points="942.5,314.0 935.7,317.4 935.7,310.6" fill="#1f70c1"/>
+  <line x1="681.0" y1="314.0" x2="935.8" y2="352.0" stroke="#1f70c1" stroke-width="1.6"/><polygon points="942.5,353.0 935.3,355.4 936.3,348.6" fill="#1f70c1"/>
+  <line x1="681.0" y1="353.0" x2="935.8" y2="315.0" stroke="#1f70c1" stroke-width="1.6"/><polygon points="942.5,314.0 936.3,318.4 935.3,311.6" fill="#1f70c1"/>
+  <line x1="681.0" y1="353.0" x2="935.7" y2="353.0" stroke="#1f70c1" stroke-width="1.6"/><polygon points="942.5,353.0 935.7,356.4 935.7,349.6" fill="#1f70c1"/>
+  <rect x="742" y="322" width="136" height="22" rx="5" fill="#ffffff" stroke="#1f70c1" stroke-width="1.2"/>
+  <text x="810" y="337" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#1f70c1">in-memory handoff</text>
+  <circle cx="662.0" cy="314.0" r="13.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="662.0" y="318.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">A<tspan dy="3" font-size="9.2" font-weight="600">1</tspan></text>
+  <circle cx="677.5" cy="314.0" r="4.1" fill="#cc0000" stroke="#660000" stroke-width="1.2"/>
+  <circle cx="662.0" cy="353.0" r="13.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="662.0" y="357.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">A<tspan dy="3" font-size="9.2" font-weight="600">2</tspan></text>
+  <circle cx="677.5" cy="353.0" r="4.1" fill="#cc0000" stroke="#660000" stroke-width="1.2"/>
+  <circle cx="958.0" cy="314.0" r="13.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="958.0" y="318.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">B<tspan dy="3" font-size="9.2" font-weight="600">1</tspan></text>
+  <circle cx="958.0" cy="353.0" r="13.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.7"/>
+  <text x="958.0" y="357.3" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.2" font-weight="700" fill="#1a1a1a">B<tspan dy="3" font-size="9.2" font-weight="600">2</tspan></text>
+  <text x="670" y="384" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#cc0000">waits for all input</text>
+  <text x="942" y="384" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#595959">keeps tasks &amp; RAM live</text>
+  <text x="810" y="416" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="600" fill="#6d4c82">blocking outputs (such as Sort or Aggregate) across shuffles</text>
+  <text x="810" y="435" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#595959">Skips storage I/O; downstream waits until A finishes</text>
+</svg>
