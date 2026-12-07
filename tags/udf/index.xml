@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Udf on Apache Texera</title><link>https://texera.staged.apache.org/tags/udf/</link><description>Recent content in Udf on Apache Texera</description><generator>Hugo</generator><language>en</language><lastBuildDate>Sun, 06 Dec 2026 22:51:22 -0600</lastBuildDate><atom:link href="https://texera.staged.apache.org/tags/udf/index.xml" rel="self" type="application/rss+xml"/><item><title>Introducing Python UDF UI Parameters in Texera</title><link>https://texera.staged.apache.org/blog/2026/12/07/python-udf-ui-parameters/</link><pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate><guid>https://texera.staged.apache.org/blog/2026/12/07/python-udf-ui-parameters/</guid><description>&lt;style&gt;
+.ui-parameter-feature{font-family:"Helvetica Neue",Arial,sans-serif;color:#14110f;background:#fff;line-height:1.65;padding:24px 44px 40px}
+.ui-parameter-feature&gt;.feature-kicker+p{font-family:Georgia,"Times New Roman",serif;font-size:21px;line-height:1.5}
+.ui-parameter-feature p,.ui-parameter-feature li{font-size:17px;line-height:1.65}
+.ui-parameter-feature h2{font-family:Georgia,"Times New Roman",serif;font-weight:900;font-size:32px;letter-spacing:-.01em;margin:48px 0 6px;line-height:1.1;color:#14110f}
+.ui-parameter-feature h2::after{content:"";display:block;width:60px;height:3px;background:#14110f;margin:6px 0 22px}
+.ui-parameter-feature .section-number{font-family:"Helvetica Neue",Arial,sans-serif;font-size:14px;font-weight:800;color:#c8451f;letter-spacing:.1em;border:2px solid #c8451f;border-radius:999px;padding:3px 11px;margin-right:10px;white-space:nowrap}
+.ui-parameter-feature pre{background:#fbf7ef;border:2px solid #14110f;border-radius:10px;padding:16px 18px;margin:20px 0 24px;font-size:14.5px;white-space:pre-wrap;overflow-wrap:anywhere}
+.ui-parameter-feature pre code{font-size:inherit;white-space:inherit}
+.ui-parameter-feature .csv-example{width:fit-content;min-width:9rem;padding:10px 16px}
+.ui-parameter-feature figure{margin:26px 0 30px}
+.ui-parameter-feature img{max-width:100%;height:auto;display:block;margin:0 auto;border:1px solid #ddd;border-radius:10px}
+.ui-parameter-feature figcaption{font-size:14px;line-height:1.5;text-align:center;font-style:italic;color:#5b5347;margin-top:8px}
+.ui-parameter-feature table{width:100%;margin:24px 0;border-collapse:collapse}
+.ui-parameter-feature th,.ui-parameter-feature td{padding:12px;border:1px solid #ddd}
+.ui-parameter-feature th{background:#fbf7ef}
+.ui-parameter-feature .feature-kicker{font-family:"Helvetica Neue",Arial,sans-serif;font-size:14px!important;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#c8451f;margin:0 0 28px}
+@media(max-width:600px){.ui-parameter-feature{padding:12px 4px 24px}.ui-parameter-feature h2{font-size:27px;line-height:1.35}.ui-parameter-feature pre{padding:12px;font-size:12px}.ui-parameter-feature p,.ui-parameter-feature li{font-size:16px}}
+&lt;/style&gt;
+&lt;div class="ui-parameter-feature"&gt;
+&lt;figure&gt;
+&lt;img alt="Python UDF editor on the left and Parameters panel on the right" src="https://texera.staged.apache.org/images/blog_hero/python-udf-ui-parameters.png"/&gt;
+&lt;figcaption&gt;Declaring &lt;code&gt;threshold&lt;/code&gt; in the script (left) adds a row to the Parameters panel (right), where its value is 0.5.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p class="feature-kicker"&gt;&lt;strong&gt;Feature Introduction · Apache Texera&lt;/strong&gt;&lt;/p&gt;</description></item></channel></rss>
