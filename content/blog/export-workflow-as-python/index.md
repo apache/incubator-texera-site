@@ -2,8 +2,8 @@
 title: "Taking a Workflow Out of Texera as a Python Script"
 linkTitle: "Workflow to Python Script"
 slug: "export-workflow-as-python"
-date: 2026-11-23
-author: Kary Zheng, advised by Professor Chen Li
+date: 2026-12-18
+author: Kary Zheng, advised by Chen Li
 description: "Texera can now hand a user the workflow they built as a standalone Python script, and the operators that export are checked by running them both ways and comparing the results."
 images:
   - /images/blog_hero/workflow-to-python-export.jpg
@@ -38,7 +38,7 @@ The Problem
 <div style="height: 3px; width: 60px; background: #14110f; margin: 0 0 22px;"></div>
 
 <p style="font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 17px; margin: 0 0 18px;">
-Texera operators already describe their work as Python. That is how the engine runs many of them: an operator hands the Python worker a block of code, and the worker executes it against the tuples it receives. The pieces of a script are therefore already in the system. What has been missing is a form of that description that stands on its own, without the runtime around it, and something to stitch the pieces into one file.
+Many Texera operators already describe their work as Python. That is how the engine runs many of them: an operator hands the Python worker a block of code, and the worker executes it against the tuples it receives. The pieces of a script are therefore already in the system. What has been missing is a form of that description that stands on its own, without the runtime around it, and something to stitch the pieces into one file.
 </p>
 
 <h3 style="font-family: Georgia,'Times New Roman',serif; font-weight: 900; font-size: 22px; margin: 30px 0 10px;">Two descriptions of the same work</h3>
@@ -59,7 +59,7 @@ Exporting a Workflow
 <div style="height: 3px; width: 60px; background: #14110f; margin: 0 0 22px;"></div>
 
 <p style="font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 17px; margin: 0 0 18px;">
-In the workspace toolbar there is a button marked with a code icon, titled <b>export as Python script</b>. It sends the workflow the user currently has open to the compiling service and shows the script that comes back. One button beside it downloads a zip, and another copies the script. Nothing about the workflow changes, and nothing has to be running first. A <a style="color: #c8451f; font-weight: bold;" href="https://www.youtube.com/watch?v=Y4CjftuzfRQ">short video</a> walks through exporting a five-operator Iris workflow and running it locally.
+In the workspace toolbar there is a button marked with a code icon, titled <b>export as Python script</b>. It sends the workflow the user currently has open to the compiling service and shows the script that comes back. In the dialog, one button downloads a zip and another copies the script. A copied script that imports from <code>texera_helpers</code> still needs the <code>texera_helpers.py</code> from the zip beside it to run. Nothing about the workflow changes, and nothing has to be running first. A <a style="color: #c8451f; font-weight: bold;" href="https://www.youtube.com/watch?v=Y4CjftuzfRQ">short video</a> walks through exporting a five-operator Iris workflow and running it locally.
 </p>
 
 <div style="margin: 34px 0;">
@@ -102,10 +102,10 @@ The one import from Texera is <code>texera_helpers</code>, a small module that s
 <td style="padding: 16px 18px; background: #fbf7ef; border-bottom: 1px solid #e3dccd; font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 15.5px; vertical-align: top;"><b>Nothing to install from Texera.</b> The zip holds <code>script.py</code> and the <code>texera_helpers.py</code> it imports from, so the unzipped folder runs with <code>python script.py</code>. Beyond that it needs pandas, with Plotly for a chart and scikit-learn or transformers for a model.</td>
 </tr>
 <tr>
-<td style="padding: 16px 18px; background: #fbf7ef; border-bottom: 1px solid #e3dccd; font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 15.5px; vertical-align: top;"><b>Every branch ends in a result.</b> A table at the end of a branch is printed, labelled with the operator it came from. A chart is written to an HTML file beside the script.</td>
+<td style="padding: 16px 18px; background: #fbf7ef; border-bottom: 1px solid #e3dccd; font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 15.5px; vertical-align: top;"><b>Every branch ends in a result.</b> A table at the end of a branch is printed, labeled with the operator it came from. A chart is written to an HTML file beside the script.</td>
 </tr>
 <tr>
-<td style="padding: 16px 18px; background: #fbf7ef; font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 15.5px; vertical-align: top;"><b>A gap is marked, not guessed.</b> An operator with no standalone form yet leaves a comment where its line would be, so the script stops at the gap instead of running on quietly.</td>
+<td style="padding: 16px 18px; background: #fbf7ef; font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 15.5px; vertical-align: top;"><b>A gap is marked, not guessed.</b> An operator with no standalone form yet leaves a comment where its line would be. An operator downstream that reads its output fails at that point instead of running on quietly.</td>
 </tr>
 </tbody>
 </table>
@@ -124,18 +124,18 @@ An operator says how it reads outside the engine by implementing one trait, <cod
 <div style="margin: 40px 0; text-align: center;">
   <img src="/images/blog_hero/workflow-to-python-translation.png" alt="The export path from the editor through the compiling service to a standalone script" style="width: 90%; height: auto; display: block; margin: 0 auto; border-radius: 12px;">
   <p style="font-size: 14px; color: #666; margin-top: 10px;">
-    The editor posts the plan, the translator walks it and asks each operator for its block, and the script comes back to the UI.
+    The editor posts the plan, the translator walks it and asks each operator for its block, and the script comes back to the UI with the helpers module it imports.
   </p>
 </div>
 
 <h3 style="font-family: Georgia,'Times New Roman',serif; font-weight: 900; font-size: 22px; margin: 30px 0 10px;">One variable per output port</h3>
 
 <p style="font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 17px; margin: 0 0 18px;">
-The translator walks the plan in topological order, gives every output port of every operator its own variable, and replaces each block's placeholders with the variables its upstream neighbours were given. Working at the level of ports rather than operators is what makes an operator with two outputs, such as Split, come out right: each of its ports carries a different data frame to a different consumer. Inputs are resolved in the consuming operator's port order rather than the order the links happen to appear in the plan, so the build side and the probe side of a join cannot be swapped by how the user drew the edges.
+The translator walks the plan in topological order, gives every output port of every operator its own variable, and replaces each block's placeholders with the variables its upstream neighbors were given. Working at the level of ports rather than operators is what makes an operator with two outputs, such as Split, come out right: each of its ports carries a different data frame to a different consumer. Inputs are resolved in the consuming operator's port order rather than the order the links happen to appear in the plan, so the build side and the probe side of a join cannot be swapped by how the user drew the edges.
 </p>
 
 <p style="font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 17px; margin: 0 0 18px;">
-At the end the translator finds every port that no link consumes. A table there is printed, labelled with the operator it came from, so a workflow that branches prints each branch. A chart has already written its HTML file under a name taken from the operator, such as <code>bar_chart_1.html</code>.
+At the end the translator finds every port that no link consumes. A table there is printed, labeled with the operator it came from, so a workflow that branches prints each branch. A chart has already written its HTML file under a name taken from the operator, such as <code>bar_chart_1.html</code>.
 </p>
 
 <h3 style="font-family: Georgia,'Times New Roman',serif; font-weight: 900; font-size: 22px; margin: 30px 0 10px;">Helpers in a module of their own</h3>
@@ -147,7 +147,7 @@ Some operators cannot be written as one pandas call and still match the engine. 
 <h3 style="font-family: Georgia,'Times New Roman',serif; font-weight: 900; font-size: 22px; margin: 30px 0 10px;">An operator with no standalone form</h3>
 
 <p style="font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 17px; margin: 0 0 18px;">
-This is the case worth being careful about. The translator writes a comment saying that the operator is not supported and names the variables that would have held its outputs. The script then fails where the gap is, loudly, instead of running to completion on a silently different pipeline. That is what makes the export useful before every operator implements the trait.
+This is the case worth being careful about. The translator writes a comment saying that the operator is not supported and names the variables that would have held its outputs. An operator downstream that reads one of those variables then fails where the gap is, loudly, instead of running to completion on a silently different pipeline. An unsupported operator at the end of a branch has nothing downstream to fail, so it leaves only the comment, and that branch prints nothing. That is what makes the export useful before every operator implements the trait.
 </p>
 
 <h2 style="font-family: Georgia,'Times New Roman',serif; font-weight: 900; font-size: 32px; letter-spacing: -.01em; margin: 48px 0 6px; line-height: 1.1; color: #14110f;">
@@ -158,7 +158,7 @@ Checking That the Script Agrees
 <div style="height: 3px; width: 60px; background: #14110f; margin: 0 0 22px;"></div>
 
 <p style="font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 17px; margin: 0 0 18px;">
-Every operator that implements the trait now has two descriptions of its own behaviour, and nothing forces them to agree. Reviewing the two side by side does not scale, and it does not catch the cases that only appear on real data: how a null sorts, what an empty group produces, whether a column of integers survives a round trip with its type intact.
+Every operator that implements the trait now has two descriptions of its own behavior, and nothing forces them to agree. Reviewing the two side by side does not scale, and it does not catch the cases that only appear on real data: how a null sorts, what an empty group produces, whether a column of integers survives a round trip with its type intact.
 </p>
 
 <div style="margin: 40px 0; text-align: center;">
@@ -171,7 +171,7 @@ Every operator that implements the trait now has two descriptions of its own beh
 <h3 style="font-family: Georgia,'Times New Roman',serif; font-weight: 900; font-size: 22px; margin: 30px 0 10px;">Run it two ways, compare the outputs</h3>
 
 <p style="font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 17px; margin: 0 0 18px;">
-One path drives the operator through the engine's own execution, the way a running workflow would. The other takes the generated block, wraps it in a script, and runs it in a Python subprocess. The comparison is per output port and by kind of data: tables column by column with their types, a model by unpickling both sides and checking that they predict the same thing, and a chart by the Plotly figure each path built, falling back to the HTML when a path drew a reason page instead of a figure. The suite reports one result per operator, named after the operator and the kind of output it compared.
+One path drives the operator through the engine's own execution, the way a running workflow would. The other takes the generated block, wraps it in a script, and runs it in a Python subprocess. The comparison is per output port and by kind of data: tables column by column with their types, a model by unpickling both sides and checking that they predict the same thing, and a chart by the Plotly figure each path built, falling back to the HTML when a path drew a reason page instead of a figure. An image, a word cloud and a nested table have no figure to read, so they are always compared as HTML. The suite reports one result per operator, named after the operator and how it was verified, or marked as flagged with the reason.
 </p>
 
 <p style="font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 17px; margin: 0 0 18px;">
@@ -196,7 +196,7 @@ It is worth being precise about what this proves. The comparison shows that the 
 <h3 style="font-family: Georgia,'Times New Roman',serif; font-weight: 900; font-size: 22px; margin: 30px 0 10px;">What it is for, day to day</h3>
 
 <p style="font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 17px; margin: 0 0 18px;">
-The harness has a second use, which turned out to matter more than the first. It is the step that tells a contributor their standalone code is finished. The suite finds a new operator the moment it is registered, builds a configuration from the operator's own schema, runs it both ways, and turns a disagreement into a failing test on the pull request rather than a bug a user finds in an exported script months later. Because these runs launch Python subprocesses, they live in their own continuous integration job, which runs only on a pull request that could change their result.
+The harness has a second use, which turned out to matter more than the first. It is the step that tells a contributor their standalone code is finished. The suite finds a new operator the moment it is registered, builds a configuration from the operator's own schema, runs it both ways, and turns a disagreement into a failing test on the pull request rather than a bug a user finds in an exported script months later. Because these runs launch Python subprocesses, they run in continuous integration only on a pull request that could change their result.
 </p>
 
 <h2 style="font-family: Georgia,'Times New Roman',serif; font-weight: 900; font-size: 32px; letter-spacing: -.01em; margin: 48px 0 6px; line-height: 1.1; color: #14110f;">
@@ -209,13 +209,13 @@ What It Covers, and What It Does Not
 <h3 style="font-family: Georgia,'Times New Roman',serif; font-weight: 900; font-size: 22px; margin: 30px 0 10px;">The families that export today</h3>
 
 <p style="font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 17px; margin: 0 0 18px;">
-They are the ones a typical workflow is made of: the relational and text operators, sampling, the file and table sources, the visualizations, and the machine learning operators, including the scikit-learn families and the Hugging Face models. Ninety-six operator classes write their own standalone code, and a further 55 scikit-learn descriptors inherit theirs from a shared base.
+They are the ones a typical workflow is made of: the relational and text operators, sampling, the file and table sources, the visualizations, and the machine learning operators, including the scikit-learn families and the Hugging Face models. Ninety-six operator classes write their own standalone code, and a further 55 scikit-learn descriptors inherit theirs from shared base classes.
 </p>
 
 <h3 style="font-family: Georgia,'Times New Roman',serif; font-weight: 900; font-size: 22px; margin: 30px 0 10px;">The operators that leave a gap</h3>
 
 <p style="font-family: 'Helvetica Neue',Arial,sans-serif; font-size: 17px; margin: 0 0 18px;">
-Some operators are outside what a single file can reasonably do. A user defined function does not export in any of its languages: the Java and R ones have no pandas form at all, and a Python one is written against the engine's own operator API, a class with a <code>process_tuple</code> method, rather than against a data frame. The Twitter and Reddit sources need credentials and a live service. The database sources need a connection the script has no way to reproduce. A few more have no standalone form yet: the loop operators, the file lister, the table reducer, the Python lambda and the Hugging Face inference operator. In each case a comment in the script says so at the point where the line would have been.
+Some operators are outside what a single file can reasonably do. A user-defined function does not export in any of its languages: the Java and R ones have no pandas form at all, and a Python one is written against the engine's own operator API, a class with a <code>process_tuple</code> method, rather than against a data frame. The Twitter and Reddit sources need credentials and a live service. The database sources need a connection the script has no way to reproduce. A few more have no standalone form yet: the loop operators, the file lister, the table reducer, the Python lambda and the Hugging Face inference operator. In each case a comment in the script says so at the point where the line would have been.
 </p>
 
 <h3 style="font-family: Georgia,'Times New Roman',serif; font-weight: 900; font-size: 22px; margin: 30px 0 10px;">Two limits worth stating plainly</h3>
